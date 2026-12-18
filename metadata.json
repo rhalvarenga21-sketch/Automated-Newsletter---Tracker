@@ -1,0 +1,6 @@
+{
+  "name": "Arquitetura Newsletter Privada M365",
+  "description": "Workbench interativo de arquitetura, fórmulas Excel, fluxos Power Automate e simulador LGPD para envio privado de newsletters 100% no Microsoft 365.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
